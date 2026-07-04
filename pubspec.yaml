@@ -1,0 +1,44 @@
+name: the_second_wife
+description: A premium restaurant application for The Second Wife B.B.Q & Continental.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Navigation & State
+  go_router: ^13.2.0
+  provider: ^6.1.2
+
+  # UI & Styling
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+  responsive_framework: ^1.2.0
+  cached_network_image: ^3.3.1
+  flutter_staggered_grid_view: ^0.7.0
+
+  # Storage & Utilities
+  shared_preferences: ^2.2.2
+  intl: ^0.19.0
+
+  # Location & Deep Linking
+  geolocator: ^11.0.0
+  geocoding: ^3.0.0
+  url_launcher: ^6.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/images/hero/
+    - assets/images/products/
+    - assets/images/gallery/
+    - assets/icons/
